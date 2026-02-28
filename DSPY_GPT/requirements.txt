@@ -1,0 +1,9 @@
+dspy-ai
+Flask
+Flask-SQLAlchemy
+Markdown
+openai
+pandas
+python-dotenv
+reportlab
+yfinance
